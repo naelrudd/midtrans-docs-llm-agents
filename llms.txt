@@ -77,7 +77,7 @@
     - [Is there any restriction format for email parameter that being sent to Midtrans?](https://docs.midtrans.com/docs/is-there-any-restriction-format-for-email-parameter-that-being-sent-to-midtrans.md)
     - [What is the difference between Payment Notification URL, Finish Redirect URL, Unfinish Redirect URL, and Error URL?](https://docs.midtrans.com/docs/what-is-the-difference-between-payment-notification-url-finish-redirect-url-unfinish-redirect-url-and-error-url.md)
     - [Do you provide logos for the all the payment types on Midtrans?](https://docs.midtrans.com/docs/do-you-provide-logos-for-the-all-the-payment-types-on-midtrans.md)
-    - [What’s the difference between Server Key and Client Key? How do I access them?](https://docs.midtrans.com/docs/whats-the-difference-between-server-key-and-client-key-how-do-i-access-them.md)
+    - [What’s the difference between Server Key, Client Key, and Signature Secret Key? How do I access them?](https://docs.midtrans.com/docs/whats-the-difference-between-server-key-and-client-key-how-do-i-access-them.md)
     - [How does my payment page looks like?](https://docs.midtrans.com/docs/how-does-my-payment-page-looks-like.md)
     - [Can we implement discount or voucher?](https://docs.midtrans.com/docs/can-we-implement-discount-or-voucher.md)
 - [Payment Method](https://docs.midtrans.com/docs/payment-method.md): Find convenience in various payment methods that suits your business
@@ -230,7 +230,7 @@
     - [Apakah ada batasan format untuk parameter email yang dikirim ke Midtrans?](https://docs.midtrans.com/docs/apakah-ada-batasan-format-untuk-parameter-email-yang-dikirim-ke-midtrans.md)
     - [Apa perbedaan antara Payment Notifications, Finsih Redirect URL, Unfinish Redirect URL, dan Error Redirect URL?](https://docs.midtrans.com/docs/apa-perbedaan-dari-server-key-dan-client-key-bagaimana-cara-mendapatkannya.md)
     - [Apa Midtrans menyediakan logo dari metode pembayaran yang tersedia di Midtrans?](https://docs.midtrans.com/docs/apa-midtrans-menyediakan-logo-dari-metode-pembayaran-yang-tersedia-di-midtrans.md)
-    - [Apa perbedaan dari Server Key dan Client Key? Bagaimana cara mendapatkannya?](https://docs.midtrans.com/docs/apa-perbedaan-dari-payment-notification-url-finish-redirect-url-unfinish-redirect-url-dan-error-url.md)
+    - [Apa perbedaan dari Server Key, Client Key dan Signature Secret Key? Bagaimana cara mendapatkannya?](https://docs.midtrans.com/docs/apa-perbedaan-dari-payment-notification-url-finish-redirect-url-unfinish-redirect-url-dan-error-url.md)
     - [Bagaimana bentuk dari halaman pembayaran saya?](https://docs.midtrans.com/docs/bagaimana-bentuk-dari-halaman-pembayaran-saya.md)
     - [Apakah saya dapat membuat sistem diskon atau voucher di eCommerce saya?](https://docs.midtrans.com/docs/apakah-saya-dapat-membuat-sistem-diskon-atau-voucher-di-ecommerce-saya.md)
 - [Metode Pembayaran](https://docs.midtrans.com/docs/metode-pembayaran.md)
